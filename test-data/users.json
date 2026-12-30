@@ -1,0 +1,22 @@
+{
+  "baseUser": {
+    "firstName": "Aryan",
+    "lastName": "QA",
+    "street": "123 Test Street",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "zipCode": "380001",
+    "phoneNumber": "9999900000",
+    "ssn": "000-00-0000",
+    "password": "TestPass@123"
+  },
+  "invalidCreds": [
+    { "username": "wrong_user_xyz", "password": "wrong_password" },
+    { "username": "", "password": "" }
+  ],
+  "securityPayloads": {
+    "sqlInjection": "' OR '1'='1",
+    "xssScript": "<script>alert('xss')</script>"
+  },
+  "boundaryAmounts": ["-100", "0", "abc"]
+}
